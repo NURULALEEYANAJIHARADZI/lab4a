@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Paragraph Content</title>
+</head>
+<body>
+    <h2>Question 1: Change Paragraph Content</h2>
+
+    <div id="myElement">
+        <p id="paraCont">Welcome to my website!</p>
+    </div>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        // Function to change content of a specific element
+        function updateContent(elementId, newText) {
+        const element = document.getElementById(elementId);
+        if (element) {
+            element.innerHTML = newText;
+        }
+        }
+
+        // Function triggered by button click
+        function changeText() {
+        updateContent("paraCont", "Hello there!");
+        }
+    </script>
+</body>
+</html>

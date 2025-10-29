@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Loop Example</title>
+
+  <script>
+    function generateNumberList(start, end) {
+      let result = "";
+      for (let i = start; i <= end; i++) {
+        result += `The number is ${i}<br>`;
+      }
+      return result;
+    }
+
+    // Function to display output in the HTML element
+    function displayNumbers() {
+      const output = generateNumberList(1, 5);
+      document.getElementById("demo").innerHTML = output;
+    }
+
+    // Automatically display numbers when page loads
+    window.onload = displayNumbers;
+  </script>
+</head>
+<body>
+  <h2>Question 3: For Loop Output</h2>
+  <p id="demo"></p>
+</body>
+</html>
